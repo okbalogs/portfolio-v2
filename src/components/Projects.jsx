@@ -4,35 +4,38 @@ import vault from '../assets/images/vault.png';
 
 const projectsData = [
     {
+        title: 'Vault Manager',
+        description:
+            'Asynchronous file management backend built with Python (Flask/FastAPI) and PostgreSQL. Features connection pooling, indexed metadata lookups for sub-millisecond query execution, and stream processing for multi-file uploads.',
+        tags: ['Python', 'Flask', 'PostgreSQL', 'JavaScript', 'REST API'],
+        image: vault,
+        bgGradient: 'linear-gradient(135deg, #1e1e2f 0%, #4facfe 100%)',
+        demoUrl: 'https://vault-9xvg.onrender.com/',
+    },
+    {
         title: '4H Devotional',
-        description: 'Engage with God through the ECWA 4H framework: Head, Heart, Hand, Help. A digital sanctuary for your daily selah.',
-        tags: ['Next.js', 'React'],
+        description:
+            'Full-stack devotional platform built with Next.js and React featuring offline-first client storage sync, dynamic content render pipelines, and responsive layout architecture.',
+        tags: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS'],
         bgGradient: 'linear-gradient(135deg, #1e1e2f 0%, #4facfe 100%)',
         demoUrl: 'https://4h-devotional.vercel.app',
     },
     {
-        title: 'Dula Lerona - Frozen Store',
-        description:
-            'Coming Soon.',
-        badge: 'Coming Soon',
-        bgGradient: 'linear-gradient(135deg, #1e1e2f 0%, #4facfe 100%)',
-        demoUrl: '#',
-    },
-    {
         title: 'Chuks Kitchen',
-        description: 'A frontend web application for a Nigerian food ordering service, built as a Figma design-to-code implementation.',
-        tags: ['React', 'CSS3'],
+        description:
+            'Performant food ordering web app built from Figma design specifications. Implemented client-side state management for cart operations, dynamic menu filtering, and mobile-optimized touch interactions.',
+        tags: ['React', 'JavaScript', 'CSS3', 'State Management'],
         image: home,
         demoUrl: 'https://chuks-kitchen.vercel.app',
     },
     {
-        title: 'Vault Manager',
+        title: 'Dula Lerona - Frozen Store',
         description:
-            'Full-stack file manager with real-time storage analytics, drag-and-drop uploads, and intelligent file categorization.',
-        tags: ['Flask', 'Python', 'JavaScript'],
-        image: vault,
+            'E-commerce store in active development. Designing an asynchronous FastAPI microservice architecture with PostgreSQL compound indexes for real-time inventory tracking and order processing.',
+        badge: 'In Development',
+        tags: ['Python', 'FastAPI', 'PostgreSQL', 'Next.js'],
         bgGradient: 'linear-gradient(135deg, #1e1e2f 0%, #4facfe 100%)',
-        demoUrl: 'https://vault-9xvg.onrender.com/',
+        demoUrl: '#',
     },
 ];
 

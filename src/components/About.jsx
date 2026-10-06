@@ -27,26 +27,29 @@ const About = () => {
                     viewport={{ once: true, margin: '-60px' }}
                     transition={{ duration: 0.6, delay: 0.15, ease: [0.645, 0.045, 0.355, 1] }}
                 >
-                    <h3>I create digital experiences.</h3>
+                    <h3>Engineering Systems Under the Hood</h3>
                     <p>
-                        I am a Computer Science student currently pursuing my degree. My journey started with a
-                        simple &apos;Hello World&apos; and has evolved into a deep passion for algorithms, web
-                        development, and AI.
+                        As a Computer Science student at the University of Lagos, my curiosity lies in how software systems work under the hood—from database queries and API design down to data structure efficiency.
                     </p>
                     <p>
-                        When I&apos;m not coding, I&apos;m exploring new tech, contributing to open source, or
-                        gaming. I believe in continuous learning and pushing the boundaries of what&apos;s
-                        possible on the web.
+                        Currently, I am actively building practical projects across the web stack using Python (FastAPI), PostgreSQL, and modern frontend tools like React and Next.js. Alongside coursework, I dedicate regular time to Data Structures and Algorithms in Python to hone my problem-solving logic and write cleaner code.
+                    </p>
+                    <p>
+                        My long-term trajectory is centered on backend engineering and intelligent data-driven systems. I believe the best way to master engineering is by building real tools, learning through failure, and reviewing code with experienced peers.
                     </p>
 
                     <div className="about-stats">
                         <div className="about-stat">
-                            <span className="about-stat__number">2</span>
-                            <span className="about-stat__label">Projects</span>
+                            <span className="about-stat__number">UniLag</span>
+                            <span className="about-stat__label">B.Sc. CS Student</span>
                         </div>
                         <div className="about-stat">
-                            <span className="about-stat__number">1+</span>
-                            <span className="about-stat__label">Years Coding</span>
+                            <span className="about-stat__number">Backend</span>
+                            <span className="about-stat__label">FastAPI &amp; PostgreSQL</span>
+                        </div>
+                        <div className="about-stat">
+                            <span className="about-stat__number">DSA</span>
+                            <span className="about-stat__label">Python Problem Solving</span>
                         </div>
                     </div>
                 </motion.div>

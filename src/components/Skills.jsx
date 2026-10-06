@@ -5,28 +5,37 @@ const skillCategories = [
     {
         title: 'Languages',
         skills: [
-            { name: 'Python', icon: 'fab fa-python', level: 75 },
-            { name: 'JavaScript (ES6+)', icon: 'fab fa-js-square', level: 80 },
+            { name: 'Python', icon: 'fab fa-python', level: 85 },
+            { name: 'JavaScript (ES6+)', icon: 'fab fa-js-square', level: 85 },
+            { name: 'TypeScript', icon: 'fas fa-code', level: 75 },
+            { name: 'SQL', icon: 'fas fa-database', level: 80 },
         ],
     },
     {
-        title: 'Web Tech',
+        title: 'Backend & Databases',
         skills: [
-            { name: 'HTML5', icon: 'fab fa-html5', level: 90 },
-            { name: 'CSS3/Sass', icon: 'fab fa-css3-alt', level: 85 },
-            { name: 'React.js', icon: 'fab fa-react', level: 80 },
-            { name: 'React Native', icon: 'fab fa-react', level: 70 },
-            { name: 'Tailwind CSS', icon: 'fab fa-css3', level: 85 },
-            { name: 'Flask', icon: 'fab fa-python', level: 65 },
+            { name: 'Python (FastAPI / Flask)', icon: 'fab fa-python', level: 85 },
+            { name: 'PostgreSQL', icon: 'fas fa-database', level: 80 },
+            { name: 'RESTful API Architecture', icon: 'fas fa-network-wired', level: 85 },
+            { name: 'Relational Database Modeling', icon: 'fas fa-table', level: 80 },
         ],
     },
     {
-        title: 'Tools & Others',
+        title: 'Frontend',
+        skills: [
+            { name: 'React.js', icon: 'fab fa-react', level: 80 },
+            { name: 'Next.js', icon: 'fas fa-layer-group', level: 75 },
+            { name: 'HTML5 & CSS3/Sass', icon: 'fab fa-html5', level: 90 },
+            { name: 'Tailwind CSS', icon: 'fab fa-css3-alt', level: 85 },
+        ],
+    },
+    {
+        title: 'Tools & Practices',
         skills: [
             { name: 'Git & GitHub', icon: 'fab fa-git-alt', level: 85 },
-            { name: 'Antigravity', icon: 'fas fa-robot', level: 75 },
-            { name: 'Linux', icon: 'fab fa-linux', level: 70 },
-            { name: 'VS Code', icon: 'fas fa-code', level: 90 },
+            { name: 'Linux & Bash', icon: 'fab fa-linux', level: 75 },
+            { name: 'Data Structures & Algorithms', icon: 'fas fa-microchip', level: 80 },
+            { name: 'VS Code & Dev Workflows', icon: 'fas fa-laptop-code', level: 90 },
         ],
     },
 ];
