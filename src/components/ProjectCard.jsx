@@ -48,7 +48,7 @@ const ProjectCard = ({
 
                 {(demoUrl || repoUrl) && (
                     <div className="project-card__links">
-                        {demoUrl && (
+                        {demoUrl && demoUrl !== '#' && (
                             <a
                                 href={demoUrl}
                                 target="_blank"

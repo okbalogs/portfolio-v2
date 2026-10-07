@@ -10,6 +10,7 @@ const projectsData = [
         tags: ['Python', 'FastAPI', 'PostgreSQL', 'Next.js', 'SSE / WebSockets', 'HMAC'],
         bgGradient: 'linear-gradient(135deg, #181824 0%, #8b5cf6 100%)',
         demoUrl: '#',
+        repoUrl: 'https://github.com/okbalogs/Webhook-Relay',
     },
     {
         title: 'Vault Manager',
