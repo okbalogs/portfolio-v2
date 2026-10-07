@@ -4,6 +4,14 @@ import vault from '../assets/images/vault.png';
 
 const projectsData = [
     {
+        title: 'Developer Webhook Relay & Replay Platform',
+        description:
+            'Self-hosted developer infrastructure for webhook testing and reliability. Built with async FastAPI for high-throughput ingestion and HMAC-SHA256 signature verification, PostgreSQL log partitioning with partial indexes on (status, next_retry_at) for efficient retries, background workers with exponential backoff, and a Next.js dashboard with SSE log streaming.',
+        tags: ['Python', 'FastAPI', 'PostgreSQL', 'Next.js', 'SSE / WebSockets', 'HMAC'],
+        bgGradient: 'linear-gradient(135deg, #181824 0%, #8b5cf6 100%)',
+        demoUrl: '#',
+    },
+    {
         title: 'Vault Manager',
         description:
             'Asynchronous file management backend built with Python (Flask/FastAPI) and PostgreSQL. Features connection pooling, indexed metadata lookups for sub-millisecond query execution, and stream processing for multi-file uploads.',
