@@ -17,7 +17,7 @@ export const profile = {
 };
 
 export const about = [
-    'I’m a third-year Computer Science student at the University of Lagos. I like the part of software most people never see: the API that has to stay fast under load, the schema that has to survive the next feature, the pipeline that ships without anyone touching a server.',
+    'I’m Oyinkansola Balogun, okbalogs on GitHub, a third-year Computer Science student at the University of Lagos. I like the part of software most people never see: the API that has to stay fast under load, the schema that has to survive the next feature, the pipeline that ships without anyone touching a server.',
     'Right now I’m building UniCopilot, a study assistant for university students, one milestone a week. Alongside it I’m studying system design and DevOps, and each idea ends up as a real decision in that codebase.',
     'Since February 2026 I’ve also been a frontend intern at TrueMinds Innovations, shipping React with a product team.',
 ];
