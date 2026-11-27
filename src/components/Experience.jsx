@@ -1,26 +1,18 @@
-import ExperienceItem from './ExperienceItem';
+import Question from './Question';
+import { experience } from '../data/content';
 
-const experienceData = [
-    {
-        date: 'Feb 2026 - Till date',
-        role: 'Frontend Engineer Intern',
-        company: 'TrueMinds Innovations Ltd',
-        description: '',
-        tech: ['React', 'JavaScript', 'CSS'],
-    },
-];
-
-const Experience = () => {
+export default function Experience() {
     return (
-        <section id="experience" className="section">
-            <h2 className="section-title">Experience</h2>
-            <div className="timeline">
-                {experienceData.map((exp, i) => (
-                    <ExperienceItem key={i} {...exp} />
+        <Question id="experience" n={4} prompt="State your relevant experience." marks={10}>
+            <ol className="ledger">
+                {experience.map((e) => (
+                    <li key={e.role} data-reveal>
+                        <span className="ledger__date">{e.period}</span>
+                        <span className="ledger__role">{e.role}</span>
+                        <span className="ledger__org">{e.org}</span>
+                    </li>
                 ))}
-            </div>
-        </section>
+            </ol>
+        </Question>
     );
-};
-
-export default Experience;
+}
