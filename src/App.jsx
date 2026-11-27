@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import Preloader from './components/Preloader';
 import Cursor from './components/Cursor';
+import ThemeToggle from './components/ThemeToggle';
 import Cover from './components/Cover';
 import Marquee from './components/Marquee';
 import About from './components/About';
@@ -25,6 +26,7 @@ export default function App() {
     <>
       <Preloader onDone={() => setReady(true)} />
       <Cursor />
+      <ThemeToggle />
       <div className="paper">
         <Cover ready={ready} />
         <Marquee />

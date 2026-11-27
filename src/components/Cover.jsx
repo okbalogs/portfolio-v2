@@ -27,7 +27,7 @@ export default function Cover({ ready }) {
             </div>
 
             <h1 className="cover__name" aria-label={profile.name}>
-                <span className="cover__word"><span>{first}</span></span>
+                <span className="cover__word"><span>{first}</span></span>{' '}
                 <span className="cover__word cover__word--italic"><span>{last}</span></span>
             </h1>
 

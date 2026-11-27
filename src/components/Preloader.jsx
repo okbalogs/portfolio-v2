@@ -1,27 +1,31 @@
 import { useEffect, useRef, useState } from 'react';
-import { gsap, prefersReducedMotion } from '../lib/motion';
+import { gsap } from '../lib/motion';
 
 const SEEN_KEY = 'paper-opened';
 
 // "Do not turn over until told." Counts to 100, then lifts the cover.
-// Shown once per browser session; skipped for reduced motion.
+// Rendered identically on the server and client so prerendered HTML hydrates
+// cleanly. An inline script in index.html adds `.no-preloader` to <html>
+// before first paint for repeat visits and reduced-motion users.
 export default function Preloader({ onDone }) {
     const root = useRef(null);
     const [count, setCount] = useState(0);
-    const [skip] = useState(
-        () => prefersReducedMotion() || sessionStorage.getItem(SEEN_KEY) === '1',
-    );
+    const [gone, setGone] = useState(false);
 
     useEffect(() => {
-        if (skip) {
+        const finish = () => {
+            setGone(true);
             onDone();
+        };
+        if (document.documentElement.classList.contains('no-preloader')) {
+            finish();
             return;
         }
         const counter = { v: 0 };
         const tl = gsap.timeline({
             onComplete: () => {
-                sessionStorage.setItem(SEEN_KEY, '1');
-                onDone();
+                try { sessionStorage.setItem(SEEN_KEY, '1'); } catch { /* private mode */ }
+                finish();
             },
         });
         tl.to(counter, {
@@ -37,7 +41,7 @@ export default function Preloader({ onDone }) {
         // eslint-disable-next-line react-hooks/exhaustive-deps
     }, []);
 
-    if (skip) return null;
+    if (gone) return null;
 
     return (
         <div className="preloader" ref={root} aria-hidden="true">

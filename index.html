@@ -3,7 +3,6 @@
 
 <head>
   <meta charset="UTF-8" />
-  <link rel="icon" type="image/svg+xml" href="/icon.svg" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#ebe8e0" />
   <meta name="description" content="Balogun Oyinkansola, applied AI and backend engineer and Computer Science student at the University of Lagos. Building UniCopilot with FastAPI, RAG on PostgreSQL/pgvector and Next.js." />
@@ -27,11 +26,87 @@
   <meta name="twitter:title" content="Balogun Oyinkansola · Applied AI &amp; Backend Engineer" />
   <meta name="twitter:description" content="Computer Science student at the University of Lagos building AI-powered backends: FastAPI, RAG on PostgreSQL/pgvector, and Next.js." />
   <meta name="twitter:image" content="https://okbalogs.tech/og.jpg" />
+  <meta name="author" content="Balogun Oyinkansola" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <script>
+    try {
+      var t = localStorage.getItem('theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      document.documentElement.dataset.theme = t;
+      if (t === 'dark') document.querySelector('meta[name="theme-color"]').setAttribute('content', '#121110');
+    } catch (e) {}
+    try {
+      if (sessionStorage.getItem('paper-opened') === '1' || matchMedia('(prefers-reduced-motion: reduce)').matches)
+        document.documentElement.classList.add('no-preloader');
+    } catch (e) {}
+  </script>
+  <noscript><style>.preloader { display: none; }</style></noscript>
+  <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://okbalogs.tech/#person",
+        "name": "Balogun Oyinkansola",
+        "url": "https://okbalogs.tech/",
+        "image": "https://okbalogs.tech/og.jpg",
+        "jobTitle": "Applied AI & Backend Engineer",
+        "description": "Computer Science student at the University of Lagos building AI-powered backends with FastAPI, retrieval on PostgreSQL/pgvector, and Next.js.",
+        "email": "mailto:okbalogs@gmail.com",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Lagos",
+          "addressCountry": "NG"
+        },
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "University of Lagos",
+          "url": "https://unilag.edu.ng"
+        },
+        "worksFor": {
+          "@type": "Organization",
+          "name": "TrueMinds Innovations"
+        },
+        "knowsAbout": [
+          "Applied AI",
+          "Retrieval-augmented generation",
+          "FastAPI",
+          "Python",
+          "PostgreSQL",
+          "pgvector",
+          "Server-sent events",
+          "Next.js",
+          "React",
+          "Docker",
+          "GitHub Actions"
+        ],
+        "sameAs": [
+          "https://github.com/okbalogs",
+          "https://linkedin.com/in/balogunoyinkansola"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://okbalogs.tech/#website",
+        "url": "https://okbalogs.tech/",
+        "name": "Balogun Oyinkansola",
+        "inLanguage": "en",
+        "publisher": {
+          "@id": "https://okbalogs.tech/#person"
+        }
+      }
+    ]
+  }
+  </script>
   <title>Balogun Oyinkansola · Applied AI &amp; Backend Engineer</title>
 </head>
 
 <body>
-  <div id="root"></div>
+  <div id="root"><!--app-html--></div>
   <script type="module" src="/src/main.jsx"></script>
 </body>
 
