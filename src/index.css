@@ -548,6 +548,60 @@ main { position: relative; z-index: 2; }
   *, *::before, *::after { transition: none !important; }
 }
 
+/* ===== phone-only "read more" ===== */
+.more__toggle { display: none; }
+.syllabus__count { display: none; }
+
+@media (max-width: 600px) {
+  .more__toggle {
+    display: inline-flex;
+    gap: 0.4rem;
+    margin-top: 1rem;
+    padding: 0.55rem 0;
+    font: 500 0.75rem var(--mono);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--pen);
+    background: none;
+    border: none;
+    border-bottom: 1px solid currentColor;
+    cursor: pointer;
+  }
+  .more:not(.is-open) > .more__body { display: none; }
+
+  /* decisions: titles stay visible, explanations open on demand */
+  .decisions__more:not(.is-open) > .more__body { display: block; }
+  .decisions__more:not(.is-open) .decisions p { display: none; }
+  .decisions__more:not(.is-open) .decisions li { padding: 0.8rem 0; }
+  .decisions h4 { font-size: 1.35rem; }
+
+  /* projects: title, type and tags only */
+  .works__desc { display: none; }
+  .works__item { padding: 1.1rem 0 1rem; }
+
+  /* learning: just what's in progress, with a count */
+  .syllabus { gap: 1.25rem; margin-top: 1.5rem; }
+  .syllabus__count {
+    display: inline;
+    float: right;
+    font-family: var(--mono);
+    font-size: 0.75rem;
+    color: var(--ink-soft);
+    padding-top: 0.6rem;
+  }
+  .syllabus h3 { font-size: 1.5rem; margin-bottom: 0.5rem; padding-bottom: 0.5rem; }
+  .syllabus li:not(.is-active) { display: none; }
+
+  /* less chrome around answers */
+  .stack-line, .figure figcaption { display: none; }
+  .q { padding-top: 4.5rem; }
+  .q__body { padding-top: 1.75rem; }
+  .part { margin-top: 2.25rem; }
+  .answer--lead { font-size: 1.3rem; }
+  .weeks__item { padding: 0.6rem 0; }
+  .weeks__title { font-size: 1.3rem; }
+}
+
 /* ===== theme toggle ===== */
 .theme-toggle {
   position: fixed;

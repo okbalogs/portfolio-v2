@@ -11,7 +11,10 @@ export default function Learning() {
             <div className="syllabus">
                 {learning.map((t) => (
                     <div key={t.title} className="syllabus__col" data-reveal>
-                        <h3>{t.title}</h3>
+                        <h3>
+                            {t.title}
+                            <span className="syllabus__count">{Math.max(t.current, 0)}/{t.phases.length}</span>
+                        </h3>
                         <ol>
                             {t.phases.map((p, i) => (
                                 <li key={p} className={i < t.current ? 'is-done' : i === t.current ? 'is-active' : ''}>

@@ -1,6 +1,7 @@
 import Question, { Part } from './Question';
 import ArchDiagram from './ArchDiagram';
 import { PenTick, PenCircle } from './Pen';
+import More from './More';
 import { flagship } from '../data/content';
 
 const ROMAN = ['i', 'ii', 'iii', 'iv', 'v'];
@@ -26,15 +27,17 @@ export default function Flagship() {
             </Part>
 
             <Part label="c" prompt="Justify four design decisions." marks={12}>
-                <ol className="decisions">
-                    {f.decisions.map((d, i) => (
-                        <li key={d.title}>
-                            <span className="decisions__n">({ROMAN[i]})</span>
-                            <h4>{d.title}</h4>
-                            <p>{d.body}</p>
-                        </li>
-                    ))}
-                </ol>
+                <More label="Show reasoning" lessLabel="Hide reasoning" className="decisions__more">
+                    <ol className="decisions">
+                        {f.decisions.map((d, i) => (
+                            <li key={d.title}>
+                                <span className="decisions__n">({ROMAN[i]})</span>
+                                <h4>{d.title}</h4>
+                                <p>{d.body}</p>
+                            </li>
+                        ))}
+                    </ol>
+                </More>
             </Part>
 
             <Part label="d" prompt="Report progress to date." marks={8}>
