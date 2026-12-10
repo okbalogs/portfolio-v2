@@ -23,7 +23,7 @@ export default function Cover({ ready }) {
             <div className="cover__meta">
                 <span>University of Lagos</span>
                 <span>Department of Computer Science</span>
-                <span>Portfolio examination · {new Date().getFullYear()}</span>
+                <span>Portfolio examination · {__BUILD_YEAR__}</span>
             </div>
 
             <h1 className="cover__name" aria-label={profile.name}>
