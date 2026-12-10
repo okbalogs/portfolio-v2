@@ -1,0 +1,173 @@
+%-------------------------
+% Resume in LaTeX, based on Jake Gutierrez's resume template
+% (https://github.com/jakegut/resume), MIT License.
+% Build: npm run cv   (writes public/cv.pdf)
+%-------------------------
+
+\documentclass[a4paper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Section formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Make the PDF machine readable (ATS friendly)
+\pdfgentounicode=1
+
+\hypersetup{
+  pdftitle={Balogun Oyinkansola - CV},
+  pdfauthor={Balogun Oyinkansola},
+}
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Balogun Oyinkansola} \\ \vspace{1pt}
+    \small Applied AI \& Backend Engineer $|$ Lagos, Nigeria \\ \vspace{1pt}
+    \small \href{mailto:okbalogs@gmail.com}{\underline{okbalogs@gmail.com}} $|$
+    \href{https://okbalogs.tech}{\underline{okbalogs.tech}} $|$
+    \href{https://github.com/okbalogs}{\underline{github.com/okbalogs}} $|$
+    \href{https://linkedin.com/in/balogunoyinkansola}{\underline{linkedin.com/in/balogunoyinkansola}}
+\end{center}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University of Lagos}{Lagos, Nigeria}
+      {Bachelor of Science in Computer Science}{Third year, in progress}
+  \resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Frontend Engineer Intern}{Feb 2026 -- Present}
+      {TrueMinds Innovations}{}
+      \resumeItemListStart
+        \resumeItem{Build React interfaces as part of a product team, using JavaScript and CSS}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{UniCopilot} $|$ \emph{Python, FastAPI, PostgreSQL, pgvector, Gemini, Next.js}}{In progress}
+          \resumeItemListStart
+            \resumeItem{Building an agentic study and past-question assistant: students pick a course, then get concepts explained or get quizzed, grounded in that course's own material}
+            \resumeItem{Streamed model replies to the Next.js client over \textbf{server-sent events} from an async FastAPI backend, chosen over WebSockets because tokens only flow one way}
+            \resumeItem{Implementing \textbf{retrieval-augmented generation} on PostgreSQL with pgvector, keeping embeddings beside relational data so chunks and courses join in SQL}
+            \resumeItem{Using hosted inference (Gemini, Groq) so the API stays fast and runs without a GPU}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{\href{https://github.com/okbalogs/Webhook-Relay}{Webhook Relay \& Replay}} $|$ \emph{FastAPI, PostgreSQL, Next.js, SSE}}{}
+          \resumeItemListStart
+            \resumeItem{Self-hosted webhook testing and replay platform with async FastAPI ingestion and \textbf{HMAC signature verification}}
+            \resumeItem{Stored delivery logs in \textbf{partitioned PostgreSQL} tables, with retry workers using exponential backoff and a live Next.js dashboard}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{\href{https://vault-9xvg.onrender.com/}{Vault Manager}} $|$ \emph{Python, Flask, PostgreSQL}}{}
+          \resumeItemListStart
+            \resumeItem{Async file-management backend with connection pooling, indexed metadata lookups and streamed multi-file uploads}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{\href{https://4h-devotional.vercel.app}{4H Devotional}} $|$ \emph{Next.js, TypeScript, Tailwind CSS}}{}
+          \resumeItemListStart
+            \resumeItem{Devotional platform with offline-first client storage sync and dynamic content rendering}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{\href{https://chuks-kitchen.vercel.app}{Chuks Kitchen}} $|$ \emph{React, JavaScript}}{}
+          \resumeItemListStart
+            \resumeItem{Food-ordering app built from Figma specs, with cart state, menu filtering and mobile-first interactions}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Python, JavaScript, TypeScript, SQL} \\
+     \textbf{Backend}{: FastAPI, Pydantic, Flask, server-sent events, REST APIs} \\
+     \textbf{AI \& Data}{: Retrieval-augmented generation, pgvector, PostgreSQL, Gemini, Groq} \\
+     \textbf{Frontend}{: React, Next.js, Tailwind CSS} \\
+     \textbf{Tools}{: Git, Docker, GitHub Actions}
+    }}
+ \end{itemize}
+
+%-----------CURRENTLY STUDYING-----------
+\section{Currently Studying}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{System design}{: networking and protocols, scaling, caching and queues, distributed systems} \\
+     \textbf{DevOps}{: Linux and Bash, Docker, cloud and Terraform, CI/CD and Kubernetes}
+    }}
+ \end{itemize}
+
+%-------------------------------------------
+\end{document}
