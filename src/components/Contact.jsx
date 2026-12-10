@@ -10,6 +10,11 @@ export default function Contact() {
             <a href={`mailto:${profile.email}`} className="mail" data-cursor="Write" data-reveal>
                 {profile.email}
             </a>
+            <p className="cv-link" data-reveal>
+                <a href="/cv.pdf" download="Balogun-Oyinkansola-CV.pdf" className="ink-link" data-cursor="Save">
+                    Download CV (PDF) ↓
+                </a>
+            </p>
             <ul className="socials" data-reveal>
                 {profile.socials.map((s) => (
                     <li key={s.label}>

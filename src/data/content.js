@@ -6,7 +6,6 @@ import vaultManager from '../assets/vault-manager.webp';
 export const profile = {
     name: 'Balogun Oyinkansola',
     role: 'Applied AI & Backend Engineer',
-    pitch: 'I build the backend side of AI products: streaming APIs, retrieval pipelines and the CI/CD that ships them.',
     status: 'Open to remote internships',
     email: 'okbalogs@gmail.com',
     location: 'Lagos, Nigeria',

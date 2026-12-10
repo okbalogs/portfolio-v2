@@ -7,13 +7,13 @@
     "dev": "vite",
     "build": "vite build && vite build --ssr src/entry-server.jsx --outDir dist-ssr && node scripts/prerender.mjs",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "cv": "pdflatex -interaction=nonstopmode -halt-on-error -output-directory=cv cv/resume.tex && cp cv/resume.pdf public/cv.pdf"
   },
   "dependencies": {
     "gsap": "^3.14.2",
     "react": "^19.2.0",
-    "react-dom": "^19.2.0",
-    "react-icons": "^5.5.0"
+    "react-dom": "^19.2.0"
   },
   "devDependencies": {
     "@eslint/js": "^9.39.1",

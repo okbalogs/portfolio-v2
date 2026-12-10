@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useState } from 'react';
 import Preloader from './components/Preloader';
 import Cursor from './components/Cursor';
 import ThemeToggle from './components/ThemeToggle';
@@ -15,7 +15,6 @@ import { initScrollEffects } from './lib/motion';
 
 export default function App() {
   const [ready, setReady] = useState(false);
-  const main = useRef(null);
 
   useEffect(() => {
     if (!ready) return;
@@ -30,7 +29,7 @@ export default function App() {
       <div className="paper">
         <Cover ready={ready} />
         <Marquee />
-        <main ref={main}>
+        <main>
           <About />
           <Flagship />
           <Projects />
